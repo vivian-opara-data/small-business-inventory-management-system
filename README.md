@@ -1,5 +1,3 @@
-# small-business-inventory-management-system
-An Excel-based inventory management system for small businesses, featuring automated sales and purchase recording, stock tracking, low-stock alerts and a dashboard.
 # Small Business Inventory Management System
 
 An Excel-based inventory management system designed to help small businesses manage products, purchases, sales, stock levels and inventory performance in one workbook.
